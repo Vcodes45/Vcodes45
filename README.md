@@ -1,13 +1,13 @@
 <div align="center">
   <img src="assets/interstellar-hero.svg" width="100%" alt="Animated black hole banner: Vansh Sharma — Full Stack Developer | AI &amp; Data Science" />
   <br /><br />
-  <strong>Portfolio: add URL</strong>
+  <a href="https://portfolio.vansh.tech/">Portfolio ↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://in.linkedin.com/in/vansh-sharma-061905309">LinkedIn ↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong>LeetCode: add URL</strong>
+  <a href="https://leetcode.com/u/Vansh2083/">LeetCode ↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong>Gmail: add address</strong>
+  <a href="mailto:vanshsharma020406@gmail.com">Gmail ↗</a>
 </div>
 
 <br />

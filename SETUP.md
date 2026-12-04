@@ -4,9 +4,9 @@ This repository is the profile README for [@Vcodes45](https://github.com/Vcodes4
 
 ## Before publishing
 
-1. Replace the clearly marked Portfolio, LeetCode, and Gmail placeholders in `README.md` with your own verified URLs or email address. Keep the navigation order as Portfolio, LinkedIn, LeetCode, Gmail.
+1. Confirm the Portfolio, LinkedIn, LeetCode, and Gmail navigation links in `README.md` still point to the accounts you want recruiters to use.
 2. Review the technical stack and project descriptions for accuracy. The featured project links are the live URLs supplied for this profile; no source repository link is implied.
-3. Commit these files on the profile repository's default branch and push. This workspace has no local commit yet, while the public profile repository already exists. Reconcile its existing history before pushing; do not force push. The hero SVG and astronaut GIF live in `assets/` and need no external hosting.
+3. Commit these files on the profile repository's default branch and push. Reconcile any remote changes before pushing; do not force push. The hero SVG and astronaut GIF live in `assets/` and need no external hosting.
 
 ## Turn on the contribution snake
 
