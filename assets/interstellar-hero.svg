@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
+  <title id="title">Vansh Sharma — Full Stack Developer | AI &amp; Data Science</title>
+  <desc id="description">An animated monochrome black hole with a typing name.</desc>
+  <defs>
+    <radialGradient id="space"><stop stop-color="#191c23"/><stop offset=".53" stop-color="#080a0e"/><stop offset="1" stop-color="#030405"/></radialGradient>
+    <radialGradient id="halo"><stop stop-color="#f4f1e7" stop-opacity=".5"/><stop offset=".22" stop-color="#b7bec6" stop-opacity=".22"/><stop offset=".6" stop-color="#7b8794" stop-opacity=".06"/><stop offset="1" stop-color="#7b8794" stop-opacity="0"/></radialGradient>
+    <linearGradient id="disc" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#9099a4" stop-opacity="0"/><stop offset=".23" stop-color="#dde1e2" stop-opacity=".45"/><stop offset=".5" stop-color="#fff8e9" stop-opacity=".95"/><stop offset=".77" stop-color="#aab4bf" stop-opacity=".4"/><stop offset="1" stop-color="#9099a4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade" x1="0" x2="1"><stop stop-color="#050608" stop-opacity="0"/><stop offset=".42" stop-color="#050608" stop-opacity=".58"/><stop offset="1" stop-color="#050608"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="typing"><rect x="0" y="0" width="0" height="84"><animate attributeName="width" values="0;0;620;620;0" keyTimes="0;.08;.58;.9;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <rect width="1200" height="400" fill="url(#space)"/>
+  <g fill="#d7dce3">
+    <circle cx="42" cy="49" r="1" opacity=".65"/><circle cx="183" cy="102" r=".8" opacity=".45"/><circle cx="90" cy="280" r="1.3" opacity=".7"/><circle cx="295" cy="46" r=".7" opacity=".55"/><circle cx="411" cy="117" r=".8" opacity=".4"/><circle cx="531" cy="32" r="1.1" opacity=".55"/><circle cx="723" cy="71" r=".8" opacity=".5"/><circle cx="834" cy="30" r="1" opacity=".55"/><circle cx="1027" cy="90" r=".9" opacity=".65"/><circle cx="1138" cy="55" r="1.2" opacity=".6"/><circle cx="1084" cy="301" r=".8" opacity=".7"/><circle cx="870" cy="348" r="1" opacity=".4"/><circle cx="502" cy="327" r=".8" opacity=".55"/><circle cx="119" cy="375" r=".8" opacity=".55"/>
+  </g>
+  <g transform="translate(345 198)">
+    <circle r="174" fill="url(#halo)"/>
+    <ellipse rx="243" ry="28" fill="none" stroke="url(#disc)" stroke-width="21" opacity=".64" filter="url(#blur)" transform="rotate(-12)"/>
+    <ellipse rx="237" ry="21" fill="none" stroke="url(#disc)" stroke-width="5" opacity=".8" transform="rotate(-12)"/>
+    <ellipse rx="93" ry="94" fill="none" stroke="#d7dbe0" stroke-width="7" opacity=".45" filter="url(#soft)"/>
+    <circle r="87" fill="#010203"/>
+    <path d="M-234 49 Q0 -22 236 -49" fill="none" stroke="url(#disc)" stroke-width="4" opacity=".85" transform="rotate(-12)"/>
+    <ellipse rx="243" ry="28" fill="none" stroke="url(#disc)" stroke-width="1" opacity=".65" transform="rotate(-12)"/>
+  </g>
+  <rect x="430" width="770" height="400" fill="url(#fade)"/>
+  <path d="M64 53h80M64 53v17M1136 53h-80M1136 53v17M64 347h80M64 347v-17M1136 347h-80M1136 347v-17" fill="none" stroke="#85909b" stroke-width="1" opacity=".42"/>
+  <text x="623" y="139" fill="#aeb8c2" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="5">EXPLORING THE SPACE BETWEEN IDEAS &amp; ENGINEERING</text>
+  <g transform="translate(620 178)">
+    <g clip-path="url(#typing)"><text x="0" y="62" fill="#f5f4ef" font-family="Georgia,'Times New Roman',serif" font-size="70" letter-spacing="-2">Vansh Sharma</text></g>
+    <rect x="0" y="6" width="2" height="65" fill="#e7e8e4"><animate attributeName="x" values="0;0;518;518;0" keyTimes="0;.08;.58;.9;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="623" y="278" fill="#c3cad1" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="1">Full Stack Developer  <tspan fill="#7e8995">|</tspan>  AI &amp; Data Science</text>
+  <line x1="623" y1="307" x2="1130" y2="307" stroke="#87909a" opacity=".3"/>
+  <text x="623" y="332" fill="#89939d" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="3">V C O D E S 4 5  /  G I T H U B</text>
+</svg>
